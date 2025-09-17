@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.0da56b08.css",
+    "main.js": "/portfolio/static/js/main.9f3808cb.js",
+    "static/media/bracelet.webp": "/portfolio/static/media/bracelet.3284b6c55ae28db13f91.webp",
+    "static/media/profile.jpg": "/portfolio/static/media/profile.8008da94e55122f93ff1.jpg",
+    "static/media/necklace.jpg": "/portfolio/static/media/necklace.c6030d7a2662d9f20bcf.jpg",
+    "index.html": "/portfolio/index.html",
+    "main.0da56b08.css.map": "/portfolio/static/css/main.0da56b08.css.map",
+    "main.9f3808cb.js.map": "/portfolio/static/js/main.9f3808cb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0da56b08.css",
+    "static/js/main.9f3808cb.js"
+  ]
+}
