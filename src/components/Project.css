@@ -1,0 +1,54 @@
+.project-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin: 20px auto;
+  max-width: 700px;
+  width: 90%;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.project-header {
+  margin-bottom: 15px;
+}
+
+.project-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f766e; /* teal */
+}
+
+.project-description {
+  font-size: 1rem;
+  color: #374151; /* dark gray */
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.project-details p {
+  font-size: 0.9rem;
+  margin: 4px 0;
+  color: #475569;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 15px;
+  background: #0f766e; /* teal button */
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-link:hover {
+  background: #115e59; /* darker teal */
+}

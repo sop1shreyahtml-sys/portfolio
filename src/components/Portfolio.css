@@ -1,0 +1,72 @@
+/* Page container */
+.portfolio-container {
+  background-color: #121212; /* Dark background */
+  padding: 50px 20px;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Page title */
+.portfolio-container h1 {
+  color: #ffffff; /* White text */
+  font-size: 3rem;
+  margin-bottom: 50px;
+  font-weight: bold;
+}
+
+/* Grid container */
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+}
+
+/* Project card */
+.project-card {
+  background-color: #1e1e2f; /* Dark card */
+  color: #ffffff; /* Ensure text is white */
+  flex: 0 1 650px; /* Width ~650px */
+  padding: 50px 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.7);
+}
+
+/* Card title */
+.project-card h2 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* Card text */
+.project-card p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #e0e0e0;
+  line-height: 1.5;
+}
+
+/* Button */
+.project-card a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 35px;
+  background-color: #ff4c60;
+  color: #ffffff;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.project-card a:hover {
+  background-color: #ff1e3c;
+}

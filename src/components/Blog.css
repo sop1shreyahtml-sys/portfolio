@@ -1,0 +1,74 @@
+.blog-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Poppins", Arial, sans-serif;
+  background: #f3e5f5; /* light lavender background */
+}
+
+.blog-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4a148c; /* deep purple */
+}
+
+/* Grid layout for cards */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+/* Blog card style */
+.blog-card {
+  background: linear-gradient(135deg, #ffffff, #fce4ec);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s, box-shadow 0.25s;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+
+.blog-card h3 {
+  margin-bottom: 10px;
+  color: #d81b60; /* bright pink for titles */
+}
+
+.blog-card .meta {
+  font-size: 0.9rem;
+  color: #6a1b9a; /* purple for meta info */
+  margin-bottom: 15px;
+}
+
+.blog-card .content {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Read more button */
+.read-more {
+  align-self: flex-start;
+  background: #8e24aa; /* purple button */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.read-more:hover {
+  background: #ad1457; /* pink on hover */
+  transform: scale(1.05);
+}
